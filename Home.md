@@ -1,0 +1,52 @@
+# Welcome to the Ecofren Wiki!
+
+**Ecofren** is an online game, powered by Web3 technologies, based on the fact that the in-game world is affected by the players' real-life choices. This document describes an interactive game designed to help people move towards an eco-social lifestyle. The game explores themes such as materials, movement, energy, ownership, and well-being, encouraging players to reflect on their consumption habits and consider more sustainable alternatives. 
+
+Ecofren is the first step towards a system where consumption points can be earned and traded in a marketplace. This concept requires additional data from fields such as energy, general consumption, logistics and traffic, agriculture, and industry. The game is designed to inspire individuals while remaining fun, non-judgmental, and engaging. It promotes a lifestyle that is both ecologically sound and socially responsible, allowing players to assess their daily choices realistically.
+
+The game integrates AI to assess questions and statements while providing small in-game tasks that encourage physical actions. Sustainability values are embedded into all aspects of production, ensuring a balance between entertainment and meaningful impact. Features like goal assessment, structured levels, and engaging content allow for continuous improvement in sustainability education and practice. Additionally, there is potential to integrate augmented reality (AR) technology, such as **Teleport Varjo**, to enhance visual immersion.
+
+## Gameplay
+In **Ecofren**, players take on the role of a customizable character who navigates a vibrant, interconnected world shaped by sustainability. The journey begins with each player creating their unique avatar, representing their progress through stats, owned items, and properties. As players engage in real-life eco-friendly activities—like recycling, reducing carbon footprints, or participating in fitness challenges—they provide proof of their actions to AI Agents within the game. These sustainable behaviors are rewarded with in-game advancements, unlocking new areas, items, and abilities.
+
+Inspired by the social and collaborative elements of games like Club Penguin, **Ecofren** allows players to interact with others in community hubs, customize their own apartments with on-chain items, and participate in eco-friendly missions and challenges. Through innovative gameplay mechanics, **Ecofren** bridges the gap between real-world impact and virtual rewards, creating a fun and meaningful experience where every choice matters.
+
+## Game's World
+The world of **Ecofren** is a vibrant, interconnected, and futuristic environment that reflects themes of sustainability, collaboration, and technological innovation. The world evolves as players contribute to sustainability efforts, creating a dynamic and immersive experience.
+
+### Key Locations
+
+1. **Central Plaza**
+   - The Central Plaza serves as the social hub of the game. It is represented as a beautifully designed park featuring a **Fun Park**, an **Arcade**, and an **Eco Café** where players can relax, chat, and engage in social activities. The park is filled with lush greenery, water fountains, and seating areas, encouraging community interaction in a serene yet vibrant setting.
+
+2. **Residential Zone**
+   - The Residential Zone is where players access their personal apartments. This area features sleek, futuristic high-rise buildings surrounded by gardens and walkways. Each apartment is customizable, allowing players to decorate their space with items and furniture earned or purchased in-game. The glowing windows and personalized nameplates on the apartments give this area a cozy yet modern feel, making it a central part of the player's identity in the game.
+
+3. **Innovation Hub**
+   - The Innovation Hub is a cutting-edge facility where players interact with AI Agents to validate their sustainable actions from the real world. The hub features holographic AI assistants and kiosks that process players' data, such as recycling efforts or fitness stats, and convert them into in-game progress. The hub’s design includes a futuristic aesthetic with interactive displays and dynamic energy visuals.
+
+4. **Marketplace**
+   - The Marketplace, or Eco Bazaar, is a lively trading zone where players can buy, sell, or trade items such as decorations, outfits, and tools. This bustling area is filled with vibrant stalls under solar-powered roofs and glowing holographic displays. Seasonal events and rotating vendors keep the Marketplace fresh and exciting.
+
+5. **Energy Nexus**
+   - The Energy Nexus is a pivotal location where players contribute to renewable energy projects, such as virtual wind farms and solar grids. The area features towering turbines, glowing solar panels, and animations showing energy flow. Players can track their contributions and see how they impact the collective game world.
+
+6. **Transport Corridor**
+   - This zone highlights eco-friendly travel and logistics. It features futuristic highways with pod-like vehicles and charging stations. Players complete challenges here to optimize travel routes and reduce emissions.
+
+7. **Green Districts**
+   - These are peaceful community areas filled with gardens, recycling centers, and interactive workstations. Players can engage in collaborative projects such as tree planting or recycling drives, fostering teamwork and creativity.
+
+8. **Academy of Sustainability**
+   - A learning center where players can participate in quizzes, challenges, and tutorials about sustainability. The Academy features holographic instructors and interactive displays, making education a fun and integral part of the game.
+
+9. **Reward Hall**
+   - The Reward Hall is a grand celebration space where top players are recognized for their achievements. With glowing trophies, leaderboards, and a stage for public acknowledgment, this area inspires competition and collaboration.
+
+10. **Teleportation Hub**
+    - A centralized location for navigating the game's world, featuring circular platforms with glowing gates leading to various zones. The Teleportation Hub enhances convenience while maintaining the game’s futuristic aesthetic.
+
+Each of these locations is designed to immerse players in a dynamic, eco-friendly universe, making sustainability both fun and rewarding.
+
+## Project Team and Collaborators
+**Ecofren** is being developed by a dedicated team committed to sustainability and game design innovation. The project is closely linked to research and development in the fields of energy, consumption, logistics, and digital ownership. Our team is continuously refining the concept, integrating real-world data, and ensuring the game aligns with global sustainability efforts.
