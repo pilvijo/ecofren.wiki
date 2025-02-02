@@ -147,8 +147,3 @@ The focus is to create a proof-of-concept that connects real-life eco actions wi
   - Secure endpoints to upload eco-action proofs, processed by the ElizaOS AI agent.
 - **Security & Data Integrity:**  
   - Use HTTPS, JWT authentication, and Supabase’s built-in security features to protect data.
-
-### **CI/CD & Testing**
-- **Continuous Integration:**  
-  - Configure automated tests for Next.js, Godot, and smart contract components.
-  - Use Autonome.fun’s CI/CD environment to streamline deployment and updates.
