@@ -21,11 +21,11 @@ In **Ecofren**, players engage in five key sustainability challenges, each repre
 
 4. **Decentralized Ownership & Digital Autonomy**
 * In a world where corporations control assets and ownership is fleeting, Web3 technologies offer a new paradigm. Players must navigate the decentralized economy, embracing digital asset ownership, blockchain-based property rights, and peer-to-peer resource sharing to break free from centralized control.
-* The challenger in this area is "my bubble", reflecting greed and mechanisms that support strong economical polarization in society. Ethical choices are to be under this topic. Truth and task - tell the truth and earn points; if the truth is ugly, yo must complete an action. 
-_(How to know, if someone tells the truth or not? It is in the core ideology of this game. You can't play it without good intentions, since within the time your profile becomes visible. The idea of the game is to create a reputation for the player, that can help in real life challenges, and open up variety of gates)._
+* The challenger in this area is "my bubble", reflecting greed and mechanisms that support strong economical polarization in society. Ethical choices are to be under this topic. Truth and task - tell the truth and earn points; if the truth is ugly, the player must complete an action. * How to know, if the player tells the truth or not? It is in the core ideology of this game. An individual can't play without good intentions, since within the time the profile becomes visible. The idea of the game is to create a reputation for the player, that can help in real life challenges, and open up variety of gates.
 
 5. **Wellbeing & Sustainable Living**
-   - The modern lifestyle often prioritizes convenience over health, leading to sedentary habits, poor nutrition, and stress. Players must engage in sustainable well-being by incorporating fitness activities, mindful eating (planetarian dietry), and holistic living practices to ensure a healthier and more balanced life. The challenger is "bad habits" who is chasing the player during the session. Completing some activities and tasks, considering the choices and picking up the better one gives the player more space and opposite.
+* The modern lifestyle often prioritizes convenience over health, leading to sedentary habits, poor nutrition, and stress. Players must engage in sustainable well-being by incorporating fitness activities, mindful eating (planetarian dietry), and holistic living practices to ensure a healthier and more balanced life. 
+* The challenger is "bad habits" who is chasing the player during the session. Completing some activities and tasks, considering the choices and picking up the better one gives the player more space and opposite.
 
 This moment is pivotal, as it establishes the player’s core mission within the game. _Based on their choices, they are given a unique starting set of objectives and initial resources that will shape their journey_. The player's performance in this introduction determines their early progress, unlocking pathways that guide them through their **first sustainability-driven quests** and game mechanics.
 
@@ -36,10 +36,11 @@ Throughout their journey, players will:
 - Engage in **daily sustainability challenges** that align with real-world eco-friendly behaviors.
 - Decorate and upgrade their **on-chain apartments** with unique, unlockable items.
 - Visit different **districts and specialized zones**, each offering new missions, AI interactions, and eco-activities.
-- Track their progress through an evolving **habit monitoring system** that visualizes the impact of their sustainable choices.
-- Participate in **community-driven projects** where players collaborate to achieve large-scale environmental goals.
+- Track their progress through an evolving **habit monitoring system** that visualizes the impact of their sustainable choices. These choices can be novel and innovative and inspire the others who can be connected with players dashboard.
+- Participate in **community-driven projects** where players collaborate to achieve large-scale environmental goals. Ref. above.
+- **Being intensive** with this game gives the player extra points. 
 
 This combination of open-world freedom, interactive learning, and meaningful decision-making ensures that **Ecofren** is both an engaging and impactful experience. Every action within the game contributes to a greater, shared purpose—helping players build habits that extend beyond the virtual world and into their real lives.
 
-Ideally, this game will leverage data management to provide personalized guidance. Players would seamlessly connect their payment card data to automatically demonstrate their sustainable actions, eliminating manual tracking.  This data-driven approach will reveal the most impactful choices, replacing current assumptions with concrete evidence.  A simple example is the automatic identification of plastic bag purchases.
+Ideally, this game will leverage data management to provide personalized guidance. For example players would seamlessly connect their payment card data to automatically demonstrate their sustainable actions, eliminating manual tracking.  This data-driven approach will reveal the most impactful choices, replacing current assumptions with concrete evidence.  A simple example is the automatic identification of plastic bag purchases.
 
