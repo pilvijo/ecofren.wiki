@@ -1,5 +1,7 @@
 # Story
 
+<img width="257" alt="Näyttökuva 2025-2-7 kello 18 32 46" src="https://github.com/user-attachments/assets/360d124f-4881-4fe3-851a-ffb86ef489d1" />
+
 ## Prologue
 The game begins in the **Innovation Hub**, a high-tech, sustainability-focused research facility that serves as the heart of scientific progress in the **Ecofren** universe. The player is a new recruit, recently hired to work alongside brilliant scientists, engineers, and AI entities dedicated to solving the world's most pressing environmental issues. 
 
