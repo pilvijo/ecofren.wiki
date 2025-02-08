@@ -1,4 +1,4 @@
-# Welcome to the Ecofren Vison!
+# Welcome to the Ecofren Vision!
 
 **Ecofren** is an online game, powered by Web3 technologies, based on the fact that the in-game world is affected by the players' real-life choices. This document describes an interactive game designed to help people move towards an eco-social lifestyle. The game explores themes such as materials, movement, energy, ownership, and well-being, encouraging players to reflect on their consumption habits and consider more sustainable alternatives. Designed to promote a more sustainable lifestyle, this game also serves an important and easy entering into the world of Web3.
 
