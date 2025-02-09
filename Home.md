@@ -8,7 +8,8 @@ The game integrates AI to _assess questions and __statements_ while _providing s
  
 A key development goal is linking real-world consumption data to the game.  An AI agent will guide players towards sustainable practices by tracking, analyzing, and learning from their actions.  This individualized approach ensures unique gaming experiences. Each player has a set of consumption points, and the game assists them in achieving a sustainable lifestyle aligned with the goal of limiting global warming to 1.5 degrees celsius. As mentioned the points can be traded in the market, which tailors the idea of consumption for an individual. 
 
-Ecosystems within the game encourage player participation.  Player activity strengthens the network of virtual nodes. 
+Ecosystems within the game encourage player participation. Player activity strengthens the network of virtual nodes.
+We are still struggling with the idea, how to create an extraordinary UX. To define the critical point of the service and understand the golden moment: the player is focusing on this area, and the flow of gaming activities could be seamless.
 
 ## Gameplay
 In **Ecofren**, players take on the role of a customizable character who navigates a vibrant, interconnected world shaped by sustainability. The journey begins with each player creating their unique avatar, representing their progress through stats, owned items, and properties. As players engage in real-life eco-friendly activities—like recycling, reducing carbon footprints, or participating in fitness challenges—they provide proof of their actions to AI Agents within the game. These sustainable behaviors are rewarded with in-game advancements, unlocking new areas, items, and abilities.
