@@ -4,7 +4,11 @@
 
 Ecofren is the first step towards a system where consumption points can be earned and traded in a marketplace. This concept requires additional data from fields such as energy, general consumption, logistics and traffic, agriculture, and industry. The game is designed to inspire individuals while remaining fun, non-judgmental, and engaging. It promotes a lifestyle that is both ecologically sound and socially responsible, allowing players to assess their daily choices realistically.
 
-The game integrates AI to _assess questions and __statements_ while _providing small in-game tasks_ that encourage physical actions. Sustainability values are embedded into all aspects of production, ensuring a balance between entertainment and meaningful impact. Features like goal assessment, structured levels, and engaging content allow for continuous improvement in sustainability education and practice. Additionally, there is _potential_ to integrate augmented reality (AR) technology, such as **Teleport Varjo**, to enhance visual immersion.
+The game integrates AI to _assess questions and __statements_ while _providing small in-game tasks_ that encourage physical actions. Sustainability values are embedded into all aspects of production, ensuring a balance between entertainment and meaningful impact. Features like goal assessment, structured levels, and engaging content allow for continuous improvement in sustainability education and practice. Additionally, there is _future_ _potential_ to integrate augmented reality (AR) technology, such as **Teleport Varjo**, to enhance visual immersion.
+ 
+A key development goal is linking real-world consumption data to the game.  An AI agent will guide players towards sustainable practices by tracking, analyzing, and learning from their actions.  This individualized approach ensures unique gaming experiences. Each player has a set of consumption points, and the game assists them in achieving a sustainable lifestyle aligned with the goal of limiting global warming to 1.5 degrees celsius. As mentioned the points can be traded in the market, which tailors the idea of consumption for an individual. 
+
+Ecosystems within the game encourage player participation.  Player activity strengthens the network of virtual nodes. 
 
 ## Gameplay
 In **Ecofren**, players take on the role of a customizable character who navigates a vibrant, interconnected world shaped by sustainability. The journey begins with each player creating their unique avatar, representing their progress through stats, owned items, and properties. As players engage in real-life eco-friendly activities—like recycling, reducing carbon footprints, or participating in fitness challenges—they provide proof of their actions to AI Agents within the game. These sustainable behaviors are rewarded with in-game advancements, unlocking new areas, items, and abilities.
@@ -50,4 +54,3 @@ Each of these locations is designed to immerse players in a dynamic, eco-friendl
 
 ## Project Team and Collaborators
 **Ecofren** is being developed by a dedicated team committed to sustainability and game design innovation. The project is closely linked to research and development in the fields of energy, consumption, logistics, and digital ownership. Our team is continuously refining the concept, integrating real-world data, and ensuring the game aligns with global sustainability efforts. The experimental game environment will evolve within its versions. 
- 
