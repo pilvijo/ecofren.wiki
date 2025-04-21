@@ -48,6 +48,7 @@ This combination of open-world freedom, interactive learning, and meaningful dec
 
 Ideally, this game will leverage data management to provide personalized guidance. For example players would seamlessly connect their payment card data to automatically demonstrate their sustainable actions, eliminating manual tracking.  This data-driven approach will reveal the most impactful choices, replacing current assumptions with concrete evidence.  A simple example is the automatic identification of plastic bag purchases.
 
-An inspirational image [the challengers](https://share.icloud.com/photos/06aHT0RftuYNoGcu-SGl6gKXg)
+An inspirational image the challengers
 Figma-files / status free 
 Moazan Ali Ghurki Design Co. (Community)
+<img width="614" alt="Näyttökuva 2025-4-21 kello 7 53 06" src="https://github.com/user-attachments/assets/1f7bc34a-0daf-4ff5-80b0-88a622c9aae9" />
