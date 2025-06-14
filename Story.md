@@ -10,23 +10,23 @@ As part of the onboarding process, the player must undertake an interview with a
 ### The Five Core Challenges
 In **Ecofren**, players engage in five key sustainability challenges, each representing a fundamental aspect of modern-day environmental and societal concerns. These challenges define the player’s journey and influence their progression through the game:
 
-1. **Energy Crisis & Renewable Solutions**
+1. **Energy Crisis & Renewable Solutions** Challenger: Dirty energy
 * The world relies heavily on fossil fuels, but sustainable alternatives exist. Players must learn how to harness clean energy sources, optimize consumption, and contribute to virtual solar and wind projects to ensure a greener future. 
 * The character challenging player in this field is called "dirty energy". Dirty energy throws knives with statements, player must pick the right ones and do it fast.
 
-2. **Eco-Logistics & Green Transport**
+2. **Eco-Logistics & Green Transport** Challenger: Bad habits
 * Modern transportation systems contribute heavily to pollution and inefficiency. Players must develop and support eco-friendly logistics, adopt sustainable travel habits, and participate in initiatives such as electric vehicle networks, ride-sharing, and efficient delivery methods. 
 
-3. **Material Waste & Circular Economy**
+3. **Material Waste & Circular Economy** Challenger: Wasteful materials
 * Overproduction and excessive waste are leading to environmental degradation. Players take on the role of waste managers, promoting recycling, upcycling, and a circular economy approach where materials are continuously reused instead of discarded. 
 * The challenger in this field is "wasteful materials" or "disposable barb".
 
-4. **Decentralized Ownership & Digital Autonomy**
+4. **Decentralized Ownership & Digital Autonomy** Challenger: Greed around the clock
 * In a world where corporations control assets and ownership is fleeting, Web3 technologies offer a new paradigm. Players must navigate the decentralized economy, embracing digital asset ownership, blockchain-based property rights, and peer-to-peer resource sharing to break free from centralized control.
 * The challenger in this area is "my bubble", reflecting greed and mechanisms that support strong economical polarization in society. Ethical choices are to be under this topic. Truth and task - tell the truth and earn points; if the truth is ugly, the player must complete an action.
 * How to know, if the player tells the truth or not? It is in the core ideology of this game. An individual can't play without good intentions, since within the time the profile becomes visible. The idea of the game is to create a reputation for the player, that can help in real life challenges, and open up variety of gates.
 
-5. **Wellbeing & Sustainable Living**
+5. **Wellbeing & Sustainable Living** Challenger: Bad Habits
 * The modern lifestyle often prioritizes convenience over health, leading to sedentary habits, poor nutrition, and stress. Players must engage in sustainable well-being by incorporating fitness activities, mindful eating (planetarian dietry), and holistic living practices to ensure a healthier and more balanced life. 
 * The challenger is "bad habits" who is chasing the player during the session. Completing some activities and tasks, considering the choices and picking up the better one gives the player more space and opposite.
 
