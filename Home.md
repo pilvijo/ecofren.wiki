@@ -22,34 +22,34 @@ The world of **Ecofren** is a vibrant, interconnected, and futuristic environmen
 ### Key Locations
 
 1. **Central Plaza**
-   - The Central Plaza serves as the social hub of the game. It is represented as a beautifully designed park featuring a **Fun Park**, an **Arcade**, and an **Eco Café** where players can relax, chat, and engage in social activities. The park is filled with lush greenery, water fountains, and seating areas, encouraging community interaction in a serene yet vibrant setting.
+   - **Prior 1**:The Central Plaza serves as the social hub of the game. It is represented as a beautifully designed park featuring a **Fun Park**, an **Arcade**, and an **Eco Café** where players can relax, chat, and engage in social activities. The park is filled with lush greenery, water fountains, and seating areas, encouraging community interaction in a serene yet vibrant setting.
 
 2. **Residential Zone**
-   - The Residential Zone is where players access their personal apartments. This area features sleek, futuristic high-rise buildings surrounded by gardens and walkways. Each apartment is customizable, allowing players to decorate their space with items and furniture earned or purchased in-game. The glowing windows and personalized nameplates on the apartments give this area a cozy yet modern feel, making it a central part of the player's identity in the game.
+   - **Prior 1**:The Residential Zone is where players access their personal apartments. This area features sleek, futuristic high-rise buildings surrounded by gardens and walkways. Each apartment is customizable,** allowing players to decorate their space with items and furniture earned or purchased in-game.** The glowing windows and personalized nameplates on the apartments give this area a cozy yet modern feel, making it a central part of the player's identity in the game. **(connection to the energy infrastructure and application)**
 
 3. **Innovation Hub**
-   - The Innovation Hub is a cutting-edge facility where players interact with AI Agents to validate their sustainable actions from the real world. The hub features holographic AI assistants and kiosks that process players' data, such as recycling efforts or fitness stats, and convert them into in-game progress. The hub’s design includes a futuristic aesthetic with interactive displays and dynamic energy visuals.
+   - **Prior 2**:The Innovation Hub is a cutting-edge facility where players interact with AI Agents to validate their sustainable actions from the real world. The hub features holographic AI assistants and kiosks that process players' data, such as recycling efforts or fitness stats, and convert them into in-game progress. The hub’s design includes a futuristic aesthetic with interactive displays and dynamic energy visuals.
 
 4. **Marketplace**
-   - The Marketplace, or Eco Bazaar, is a lively trading zone where players can buy, sell, or trade items such as decorations, outfits, and tools. This bustling area is filled with vibrant stalls under solar-powered roofs and glowing holographic displays. Seasonal events and rotating vendors keep the Marketplace fresh and exciting.
+   - **Prior 3:**The Marketplace, or Eco Bazaar, is a lively trading zone where players can buy, sell, or trade items such as decorations, outfits, and tools. This bustling area is filled with vibrant stalls under solar-powered roofs and glowing holographic displays. Seasonal events and rotating vendors keep the Marketplace fresh and exciting.
 
 5. **Energy Nexus**
-   - The Energy Nexus is a pivotal location where players contribute to renewable energy projects, such as virtual wind farms and solar grids. The area features towering turbines, glowing solar panels, and animations showing energy flow. Players can track their contributions and see how they impact the collective game world.
+   - **Prior 2:** The Energy Nexus is a pivotal location where players contribute to renewable energy projects, such as virtual wind farms and solar grids. The area features towering turbines, glowing solar panels, and animations showing energy flow. Players can track their contributions and see how they impact the collective game world.
 
 6. **Transport Corridor**
-   - This zone highlights eco-friendly travel and logistics. It features futuristic highways with pod-like vehicles and charging stations. Players complete challenges here to optimize travel routes and reduce emissions.
+   -** Prior 3:** This zone highlights eco-friendly travel and logistics. It features futuristic highways with pod-like vehicles and charging stations. Players complete challenges here to optimize travel routes and reduce emissions**_(connection to local infrastructure)_**
 
 7. **Green Districts**
-   - These are peaceful community areas filled with gardens, recycling centers, and interactive workstations. Players can engage in collaborative projects such as tree planting or recycling drives, fostering teamwork and creativity.
+   - **Prior 3: **These are peaceful community areas filled with gardens, recycling centers, and interactive workstations. Players can engage in collaborative projects such as tree planting or recycling drives, fostering teamwork and creativity. **Did you meet a senior in the garden today? Had a chat with them? You can claim a reward.**
 
 8. **Academy of Sustainability**
-   - A learning center where players can participate in quizzes, challenges, and tutorials about sustainability. The Academy features holographic instructors and interactive displays, making education a fun and integral part of the game.
+   - **Prior 3:** A learning center where players can participate in quizzes, challenges, and tutorials about sustainability. The Academy features holographic instructors and interactive displays, making education a fun and integral part of the game.
 
 9. **Reward Hall**
-   - The Reward Hall is a grand celebration space where top players are recognized for their achievements. With glowing trophies, leaderboards, and a stage for public acknowledgment, this area inspires competition and collaboration.
+   - **Prior 4: **The Reward Hall is a grand celebration space where top players are recognized for their achievements. With glowing trophies, leaderboards, and a stage for public acknowledgment, this area inspires competition and collaboration.
 
 10. **Teleportation Hub**
-    - A centralized location for navigating the game's world, featuring circular platforms with glowing gates leading to various zones. The Teleportation Hub enhances convenience while maintaining the game’s futuristic aesthetic.
+    - **Prior 4: **A centralized location for navigating the game's world, featuring circular platforms with glowing gates leading to various zones. The Teleportation Hub enhances convenience while maintaining the game’s futuristic aesthetic.
 
 Each of these locations is designed to immerse players in a dynamic, eco-friendly universe, making sustainability both fun and rewarding.
 
