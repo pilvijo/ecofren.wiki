@@ -37,7 +37,7 @@ The world of **Ecofren** is a vibrant, interconnected, and futuristic environmen
    - **Prior 2**:The Energy Nexus is a pivotal location where players contribute to renewable energy projects, such as virtual wind farms and solar grids. The area features towering turbines, glowing solar panels, and animations showing energy flow. Players can track their contributions and see how they impact the collective game world.
 
 6. **Transport Corridor**
-   -** Prior 3:** This zone highlights eco-friendly travel and logistics. It features futuristic highways with pod-like vehicles and charging stations. Players complete challenges here to optimize travel routes and reduce emissions**_(connection to local infrastructure)_**
+   - **Prior 3:**This zone highlights eco-friendly travel and logistics. It features futuristic highways with pod-like vehicles and charging stations. Players complete challenges here to optimize travel routes and reduce emissions**_(connection to local infrastructure)_**
 
 7. **Green Districts**
    - **Prior 3**:These are peaceful community areas filled with gardens, recycling centers, and interactive workstations. Players can engage in collaborative projects such as tree planting or recycling drives, fostering teamwork and creativity. **Did you meet a senior in the garden today? Had a chat with them? You can claim a reward.**
