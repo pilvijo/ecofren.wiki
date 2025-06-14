@@ -7,7 +7,7 @@ Objective: Establish the core team, workflows, and development infrastructure. (
 
 ### Management & Team Building 
 
-● Identify Key Roles: Determine needed expertise — a blockchain developer, game designer, front-end/UX designer, and AI/ML developer (tasks on AI are pretty easy, this is optional). Given the small initial team, plan to contract or onboard talent for these roles as needed. 
+● Identify Key Roles: Determine needed expertise — **a blockchain developer, game designer, front-end/UX designer, and AI/ML developer **(tasks on AI are pretty easy, this is optional). Given the small initial team, plan to contract or onboard talent for these roles as needed. 
 
 ● Recruitment: Begin recruiting for critical gaps (e.g. smart contract specialist, UX designer). Prepare job descriptions and leverage networks to find candidates. The Project Manager leads this effort, while ensuring candidates align with Ecofren’s sustainability vision. 
 
