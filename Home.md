@@ -49,7 +49,7 @@ The world of **Ecofren** is a vibrant, interconnected, and futuristic environmen
    - **Prior 4**:The Reward Hall is a grand celebration space where top players are recognized for their achievements. With glowing trophies, leaderboards, and a stage for public acknowledgment, this area inspires competition and collaboration.
 
 10. **Teleportation Hub**
-    - **Prior 4:**A centralized location for navigating the game's world, featuring circular platforms with glowing gates leading to various zones. The Teleportation Hub enhances convenience while maintaining the game’s futuristic aesthetic.
+    - **Prior 4**:A centralized location for navigating the game's world, featuring circular platforms with glowing gates leading to various zones. The Teleportation Hub enhances convenience while maintaining the game’s futuristic aesthetic.
 
 Each of these locations is designed to immerse players in a dynamic, eco-friendly universe, making sustainability both fun and rewarding.
 
