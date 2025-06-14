@@ -52,3 +52,12 @@ An inspirational image the challengers
 Figma-files / status free 
 Moazan Ali Ghurki Design Co. (Community)
 <img width="614" alt="Näyttökuva 2025-4-21 kello 7 53 06" src="https://github.com/user-attachments/assets/1f7bc34a-0daf-4ff5-80b0-88a622c9aae9" />
+
+
+New ideas: 
+Residental zone & wasteful materials: gamer can add a device (lamp) into system: the information of the consumption and sustainability are evaluated in game, gamer earns rewards by sustainable choices and sharing consumption data. creation of the digital twin.
+
+Transport corridor & bad habits: gamer offers the lift to a colleague for a year instead driving by herself, better use of resources. gamer will be rewarded. creation of the digital reputation and digital twin.
+
+Innovation hub & bad habits: gamer joins the charity, spends some time with lonely neighbor or takes out the neighbor's dog. Adding the photo and information launches the reward. creation of the digital reputation and digital twin. 
+
